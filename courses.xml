@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses>
+  <course>
+    <title> LEARN HTML</title>
+    <instructor>Venkat Krishna</instructor>
+    <price>799</price>
+    <rating>4.5</rating>
+    <duration>4 Weeks</duration>
+  </course>
+  <course>
+    <title>CSS ADVANCED</title>
+    <instructor>Swathi</instructor>
+    <price>1299</price>
+    <rating>4.7</rating>
+    <duration>6 Weeks</duration>
+  </course>
+  <course>
+    <title>JavaScript </title>
+    <instructor>kiran</instructor>
+    <price>1499</price>
+    <rating>4.8</rating>
+    <duration>8 Weeks</duration>
+  </course>
+</courses>
